@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+database/chroma_db/
+.streamlit/secrets.toml
+
+offline_wheels/
+offline_wheels.zip
+ollama_backup/
